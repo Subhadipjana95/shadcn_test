@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "shadcn_test",
+  "homepage": "https://github.com/Subhadipjana95/shadcn_test",
+  "items": [
+    {
+      "name": "readme",
+      "type": "registry:file",
+      "files": [
+        {
+          "path": "README.md",
+          "type": "registry:file",
+          "target": "~/test/README.md"
+        }
+      ]
+    }
+  ]
+}
